@@ -51,6 +51,39 @@ El enrutamiento de demostración se resuelve con rutas de `window.location.pathn
 
 ![Dashboard de administración](docs/screenshots/admin-dashboard.png)
 
+## Ilustraciones del proyecto
+
+### Selección de cuenta
+
+<table>
+  <tr>
+    <td align="center"><strong>Talento</strong><br><img src="./public/images/access-talent.png" width="180" alt="Ilustración de acceso para talento"></td>
+    <td align="center"><strong>Recursos Humanos</strong><br><img src="./public/images/access-rh.png" width="180" alt="Ilustración de acceso para Recursos Humanos"></td>
+    <td align="center"><strong>Administración</strong><br><img src="./public/images/access-admin.png" width="180" alt="Ilustración de acceso para administración"></td>
+  </tr>
+</table>
+
+### Ilustraciones de roles y postulaciones
+
+<table>
+  <tr>
+    <td align="center"><strong>Administración</strong><br><img src="./public/images/admin-role.png" width="180" alt="Avatar ilustrado de administración"></td>
+    <td align="center"><strong>Recursos Humanos</strong><br><img src="./public/images/rh-role.png" width="180" alt="Avatar ilustrado de Recursos Humanos"></td>
+    <td align="center"><strong>Talento</strong><br><img src="./public/images/talent-role.png" width="180" alt="Avatar ilustrado de talento"></td>
+    <td align="center"><strong>Postulación</strong><br><img src="./public/images/application-avatar.png" width="180" alt="Avatar ilustrado para postulaciones"></td>
+  </tr>
+</table>
+
+### Fondos de acceso
+
+<table>
+  <tr>
+    <td align="center"><strong>Selección de cuenta</strong><br><img src="./public/images/access-waves.png" width="300" alt="Fondo de ondas de selección de cuenta"></td>
+    <td align="center"><strong>Inicio de sesión</strong><br><img src="./public/images/login-waves.png" width="300" alt="Fondo de ondas de inicio de sesión"></td>
+    <td align="center"><strong>Recursos Humanos</strong><br><img src="./public/images/login-rh-illustration.png" width="220" alt="Ilustración de inicio de sesión para Recursos Humanos"></td>
+  </tr>
+</table>
+
 ## Video
 
 [Ver video del proyecto en YouTube](https://youtu.be/vCBLGGVmCR0)
