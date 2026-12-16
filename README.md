@@ -1,5 +1,12 @@
 # Amatia
 
+[![Estado: en desarrollo](https://img.shields.io/badge/Estado-En%20desarrollo-F97316?style=for-the-badge)](https://github.com/whaomi23/AMATIA)
+[![React 18](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=20232A)](https://react.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES%20Modules-F7DF1E?style=for-the-badge&logo=javascript&logoColor=20232A)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Vite 6](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![Font Awesome](https://img.shields.io/badge/Font_Awesome-Free_Solid-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)](https://fontawesome.com/)
+
 Amatia es una experiencia de búsqueda de empleo que conecta a personas candidatas con oportunidades profesionales y ofrece espacios de interfaz para talento, Recursos Humanos y administración. Este repositorio contiene un prototipo frontend enfocado en UI/UX; utiliza datos de demostración y no requiere un backend para explorar sus pantallas.
 
 ## Experiencia y diseño
