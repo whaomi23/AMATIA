@@ -1,0 +1,77 @@
+# Amatia
+
+Amatia es una experiencia de búsqueda de empleo que conecta a personas candidatas con oportunidades profesionales y ofrece espacios de interfaz para talento, Recursos Humanos y administración. Este repositorio contiene un prototipo frontend enfocado en UI/UX; utiliza datos de demostración y no requiere un backend para explorar sus pantallas.
+
+## Experiencia y diseño
+
+- Interfaz en español con una identidad visual violeta, superficies claras, acentos por categoría y controles con relieve.
+- Diseño adaptable para escritorio y móvil.
+- Navegación diferenciada por tipo de cuenta: talento, Recursos Humanos y administración.
+- Búsqueda y filtros de vacantes por categoría.
+- Flujo de postulación que permite adjuntar un CV diferente para cada vacante. En esta demo, el archivo permanece en el navegador y no se envía a un servidor.
+- Pantallas de acceso, registro y dashboards con métricas y datos de muestra.
+- Iconografía SVG y Font Awesome, con ilustraciones locales.
+
+## Tecnologías
+
+- React 18
+- Vite 6
+- JavaScript (ES modules)
+- CSS
+- Font Awesome Free Solid y React Font Awesome
+
+## Capturas
+
+### Dashboard de talento
+
+![Dashboard de talento](docs/screenshots/talent-dashboard.png)
+
+### Selección de tipo de cuenta
+
+![Selección de tipo de cuenta](docs/screenshots/access-account-selection.png)
+
+### Acceso de administración
+
+![Inicio de sesión de administración](docs/screenshots/admin-login.png)
+
+### Dashboard de administración
+
+![Dashboard de administración](docs/screenshots/admin-dashboard.png)
+
+## Video
+
+[Ver video del proyecto en YouTube](https://youtu.be/vCBLGGVmCR0)
+
+## Ejecución local
+
+Requisitos: Node.js y npm.
+
+```bash
+npm install
+npm run dev
+```
+
+Vite mostrará la dirección local en la terminal. Para generar la versión de producción:
+
+```bash
+npm run build
+```
+
+## Rutas de demostración
+
+| Ruta | Pantalla |
+| --- | --- |
+| `/` | Dashboard de talento |
+| `/acceso` | Selección de tipo de cuenta |
+| `/usuario/login` | Acceso de talento |
+| `/usuario/registro` | Registro de talento |
+| `/rh/login` | Acceso de Recursos Humanos |
+| `/rh/registro` | Registro de Recursos Humanos |
+| `/rh/dashboard` | Dashboard de Recursos Humanos |
+| `/admin` o `/admin/dashboard` | Dashboard de administración |
+| `/admin/login` | Acceso de administración |
+| `/admin/registro` | Registro de administración |
+
+## Alcance de la demo
+
+Las cuentas, métricas, vacantes y postulaciones son datos de demostración. La autenticación y las acciones de gestión no están conectadas a servicios backend. El flujo de postulación valida el tipo y el tamaño del archivo en la interfaz, pero no lo carga a un servidor.
