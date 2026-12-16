@@ -14,11 +14,17 @@ Amatia es una experiencia de búsqueda de empleo que conecta a personas candidat
 
 ## Tecnologías
 
-- React 18
-- Vite 6
-- JavaScript (ES modules)
-- CSS
-- Font Awesome Free Solid y React Font Awesome
+- **HTML5** para la estructura de la aplicación.
+- **CSS3** para estilos, diseño adaptable, animaciones y efectos visuales.
+- **JavaScript (ES modules)** y **JSX** para la lógica y los componentes.
+- **React 18** y **React DOM** para construir y renderizar las interfaces.
+- **React Hooks** (`useState`, `useEffect`, `useMemo` y `useCallback`) para estado, efectos y cálculos de interfaz.
+- **Vite 6** y **`@vitejs/plugin-react`** para desarrollo local y compilación.
+- **Font Awesome Free Solid** y **React Font Awesome** para iconografía.
+- **SVG inline** para iconos e ilustraciones de interfaz.
+- **npm** para instalar y administrar dependencias.
+
+El enrutamiento de demostración se resuelve con rutas de `window.location.pathname`; no se utiliza una librería externa de routing.
 
 ## Capturas
 
