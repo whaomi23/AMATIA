@@ -86,7 +86,9 @@ El enrutamiento de demostración se resuelve con rutas de `window.location.pathn
 
 ## Video
 
-[Ver video del proyecto en YouTube](https://youtu.be/vCBLGGVmCR0)
+[![Reproducir video de Amatia](https://img.youtube.com/vi/vCBLGGVmCR0/hqdefault.jpg)](https://www.youtube.com/watch?v=vCBLGGVmCR0)
+
+*Haz clic en la miniatura para reproducir el video en YouTube.*
 
 ## Ejecución local
 
